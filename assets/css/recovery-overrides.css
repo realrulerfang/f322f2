@@ -1,0 +1,36 @@
+/* Local restoration layer: keeps the captured site's original stylesheet intact. */
+@font-face{font-family:Manrope;src:url("../fonts/clank-v1/manrope-400.woff2") format("woff2");font-display:swap;font-weight:400 600}
+@font-face{font-family:Manrope;src:url("../fonts/clank-v1/manrope-700.woff2") format("woff2");font-display:swap;font-weight:700}
+@font-face{font-family:Oxanium;src:url("../fonts/clank-v1/oxanium.woff2") format("woff2");font-display:swap;font-weight:200 800}
+@font-face{font-family:Plex;src:url("../fonts/clank-v1/plex.woff2") format("woff2");font-display:swap;font-weight:400}
+[hidden]{display:none!important}
+.story-stage{background:#211e2b}
+.poster-initial{background-image:url("../media/clank-performance-v1/hero-desktop.avif")}
+.story-video{position:absolute;z-index:1;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;pointer-events:none}
+.story-panel{transition:opacity .42s ease,transform .55s cubic-bezier(.2,.7,.15,1),visibility .42s}
+.hero-copy{opacity:1;visibility:visible;transform:none}
+.hero-identity{min-height:0}
+.story-beat,.flow-section,.ending-copy{opacity:0;visibility:hidden;transform:translateY(16px)}
+.story-beat.is-current,.flow-section.is-current,.ending-copy.is-current{opacity:1;visibility:visible;transform:none}
+.hero-copy.is-faded{opacity:0;visibility:hidden;transform:translateY(-12px)}
+.flow-shade{transition:opacity .5s ease}
+.story-stage.motion-paused .film-grain{animation-play-state:paused}
+.story-controls,.chapter-rail{transition:opacity .25s ease}
+.chapter-rail button{font:inherit}
+.story-controls .timeline input{appearance:none;background:transparent}
+.story-controls .timeline input::-webkit-slider-thumb{appearance:none;width:12px;height:12px;border-radius:50%;background:var(--signal);opacity:0}
+.story-controls .timeline input::-moz-range-thumb{width:12px;height:12px;border:0;border-radius:50%;background:var(--signal);opacity:0}
+.reading-poster{margin:0 0 90px;max-width:1120px}
+.reading-poster img{display:block;width:100%;height:auto}
+.reading-poster figcaption{margin-top:12px;color:var(--muted);font:9px Plex,monospace;letter-spacing:.11em}
+.reading-story .reading-scene{padding:25px 0;border-top:1px solid var(--line);max-width:850px}
+.reading-story .reading-scene>div{margin:0;max-width:680px}
+.reading-story .reading-scene h2{margin:15px 0}
+.reading-story .reading-scene p:last-child{font-size:16px;line-height:1.8;color:var(--muted)}
+.reading-intro .text-link{margin-top:28px;cursor:pointer}
+.menu-backdrop{z-index:1000}
+@media(max-width:759px){
+  .poster-initial{background-image:url("../media/clank-performance-v1/hero-desktop.avif");background-position:78% 36%;background-size:auto 51%;background-repeat:no-repeat;background-color:#211e2b}
+  .story-video{object-position:70% center}
+}
+@media(prefers-reduced-motion:reduce){.story-panel{transition:none!important}}

@@ -1,0 +1,23 @@
+Source capture: clankinu.xyz HAR
+Captured HTTP entries: 16 (all recorded as HTTP 200)
+
+Recovered resources:
+- /                                  text/html
+- /fonts/clank-v1/manrope-400.woff2 font/woff2
+- /fonts/clank-v1/manrope-700.woff2 font/woff2
+- /fonts/clank-v1/plex.woff2        font/woff2
+- /fonts/clank-v1/oxanium.woff2     font/woff2
+- /media/clank-performance-v1/hero-desktop.avif image/avif
+- /media/clank-adaptive-v1/hero-480.mp4      video/mp4 (4 seconds)
+- /media/clank-adaptive-v1/hero-1080.mp4     video/mp4 (4 seconds)
+- /branding/clank-logo-white-v3.svg image/svg+xml
+- /branding/clank-icon-white-v3.svg image/svg+xml
+- original Next.js CSS and JavaScript chunks under assets/_next/
+
+Not present in the HAR, but referenced by the captured page code:
+- /media/clank-v1/desktop.json and /media/clank-v1/mobile.json
+- Scene frame images: hero.webp, below.webp, connection.webp, restored.webp, network.webp
+- Separate mobile poster: /media/clank-performance-v1/hero-mobile.avif
+- Additional adaptive streaming manifests/segments for the original scroll animation
+
+The local reconstruction substitutes the preserved desktop poster for the missing mobile poster and uses the captured 4-second hero loop as a continuous background. The missing scene assets were not fabricated.
